@@ -1,0 +1,23 @@
+{
+  "name": "Mawla Fruits",
+  "short_name": "Mawla Fruits",
+  "description": "Mawla's Fruits Shop",
+  "icons": [
+    {
+      "src": "./Images/MY Personal Logo FOR DARK MODE.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./Images/MY Personal Logo FOR DARK MODE.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#fc5d35",
+  "background_color": "#f7f7f7",
+  "display": "standalone"
+}
+
